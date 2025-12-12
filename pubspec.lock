@@ -524,10 +524,17 @@ packages:
     dependency: transitive
     description:
       name: path_provider_foundation
+<<<<<<< Updated upstream
       sha256: "6d13aece7b3f5c5a9731eaf553ff9dcbc2eff41087fd2df587fd0fed9a3eb0c4"
       url: "https://pub.dev"
     source: hosted
     version: "2.5.1"
+=======
+      sha256: efaec349ddfc181528345c56f8eda9d6cccd71c177511b132c6a0ddaefaa2738
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.3"
+>>>>>>> Stashed changes
   path_provider_linux:
     dependency: transitive
     description:
@@ -676,10 +683,17 @@ packages:
     dependency: transitive
     description:
       name: shared_preferences_foundation
+<<<<<<< Updated upstream
       sha256: "4e7eaffc2b17ba398759f1151415869a34771ba11ebbccd1b0145472a619a64f"
       url: "https://pub.dev"
     source: hosted
     version: "2.5.6"
+=======
+      sha256: "1c33a907142607c40a7542768ec9badfd16293bac51da3a4482623d15845f88b"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.5.5"
+>>>>>>> Stashed changes
   shared_preferences_linux:
     dependency: transitive
     description:
@@ -793,10 +807,17 @@ packages:
     dependency: transitive
     description:
       name: url_launcher_ios
+<<<<<<< Updated upstream
       sha256: cfde38aa257dae62ffe79c87fab20165dfdf6988c1d31b58ebf59b9106062aad
       url: "https://pub.dev"
     source: hosted
     version: "6.3.6"
+=======
+      sha256: "6b63f1441e4f653ae799166a72b50b1767321ecc263a57aadf825a7a2a5477d9"
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.3.5"
+>>>>>>> Stashed changes
   url_launcher_linux:
     dependency: transitive
     description:
@@ -809,10 +830,17 @@ packages:
     dependency: transitive
     description:
       name: url_launcher_macos
+<<<<<<< Updated upstream
       sha256: "368adf46f71ad3c21b8f06614adb38346f193f3a59ba8fe9a2fd74133070ba18"
       url: "https://pub.dev"
     source: hosted
     version: "3.2.5"
+=======
+      sha256: "8262208506252a3ed4ff5c0dc1e973d2c0e0ef337d0a074d35634da5d44397c9"
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.2.4"
+>>>>>>> Stashed changes
   url_launcher_platform_interface:
     dependency: transitive
     description:

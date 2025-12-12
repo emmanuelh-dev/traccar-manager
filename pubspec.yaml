@@ -1,5 +1,5 @@
 name: traccar_manager
-description: "Traccar Manager"
+description: "Vzla GPS"
 publish_to: 'none'
 version: 5.2.1+64
 
@@ -36,3 +36,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/vzla_logo.png"
+  min_sdk_android: 21
