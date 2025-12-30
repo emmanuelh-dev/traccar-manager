@@ -1,4 +1,4 @@
-package org.traccar.manager
+package com.vzla.gps
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 
